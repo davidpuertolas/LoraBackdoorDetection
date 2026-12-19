@@ -3,8 +3,8 @@
 Repository for the paper:
 
 **Detecting Backdoored LoRAs from Weights Alone**  
-Anonymous authors  
-Under review as a conference paper at COLM 2026 (double-blind)
+Weight space Detection of Backdoors in LoRA Adapters (first author). arXiv:2602.15195, 2026. Earlier version accepted at two ICLR 2026 workshops. Cited by researchers from Google DeepMind and Anthropic, among others.
+https://arxiv.org/pdf/2602.15195
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
